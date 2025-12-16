@@ -1,0 +1,2 @@
+# inventariopython
+con sqlite
